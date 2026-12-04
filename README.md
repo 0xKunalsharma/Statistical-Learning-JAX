@@ -1,6 +1,8 @@
 # Statistical-Learning
 My statistical learning stuff....
 
+Remember that all models are wrong; the practical question is how wrong do they have to be to not be useful. - George E. P. Box
+
   ## Notebooks
 # Statistical Learning with JAX — ISLR
 

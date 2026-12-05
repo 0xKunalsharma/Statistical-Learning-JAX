@@ -6,7 +6,7 @@ Remember that all models are wrong; the practical question is how wrong do they 
   ## Notebooks
 # Statistical Learning with JAX — ISLR
 
-A hands-on implementation of concepts from **An Introduction to Statistical Learning (ISLR)** using JAX and Optax.
+A hands-on implementation of concepts from **An Introduction to Statistical Learning (ISLR)** using JAX and Optax (Raw SGD is also there)
 
 The goal of this project is to understand statistical learning from the mathematical foundations up, implementing models, optimization procedures, and statistical inference rather than treating machine learning as a black box.
 

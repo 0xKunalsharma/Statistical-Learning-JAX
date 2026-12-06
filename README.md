@@ -1,12 +1,10 @@
 # Statistical Learning with JAX — ISLR
 
-A hands-on implementation of concepts from **An Introduction to Statistical Learning (ISLR)** using JAX and Optax (raw SGD included).
+ISLR, implemented instead of imported. JAX + Optax, raw SGD included.
 
 > "Remember that all models are wrong; the practical question is how wrong do they have to be to not be useful." — George E. P. Box
 
-The goal of this project is to understand statistical learning from the mathematical foundations up — implementing models, optimization procedures, and statistical inference rather than treating machine learning as a black box.
-
-## 📚 Notebooks
+## Notebooks
 
 | ISLR Section | Notebook | Concepts |
 |---|---|---|
@@ -16,62 +14,22 @@ The goal of this project is to understand statistical learning from the mathemat
 | 3.3 | `Statistical_Learning_3_3_Multiple_Linear_Regression.ipynb` | Multiple regression, real-world dataset |
 | 3.6 | `ols_polynomial_regression_jax.ipynb` | Polynomial regression, normal equations, F-statistic |
 
-## 🔬 What's Inside?
+## What's inside
 
-### 1. Introduction to Regression Models
-- Implementing a parametric linear regression model.
-- Learning weights and bias using Optax SGD.
-- Visualizing the optimization process through loss curves.
+**Introduction to regression models** — a parametric linear regression model trained with Optax SGD, loss curves plotted so the optimization is visible, not assumed.
 
-### 2. Simple Linear Regression and OLS
-- Deriving the OLS slope using centered sums.
-- Calculating the t-statistic for regression coefficients.
-- Investigating the effect of noise on parameter estimates.
+**Simple linear regression and OLS** — OLS slope derived from centered sums, t-statistics for the coefficients, and what noise does to all of it.
 
-### 3. Hypothesis Testing and Confidence Intervals
-- Training regression models using MSE.
-- Recovering the Residual Sum of Squares:
+**Hypothesis testing and confidence intervals** — training against MSE, recovering RSS ($RSS = n \cdot MSE$), testing $H_0: \beta_1 = 0$, then standard errors, p-values and intervals.
 
-$$RSS = n \cdot MSE$$
+**Multiple linear regression** — Kaggle's Student Performance dataset via `mlcroissant`, missing observations handled, categorical predictors encoded.
 
-- Testing the null hypothesis:
+**Polynomial regression** — design matrix $\Phi = [1, x, x^2]$, normal equations via `jnp.linalg.solve`, residual standard error, and an F-test on the quadratic term ($H_0: \beta_2 = 0$).
 
-$$H_0: \beta_1 = 0$$
+## Stack
 
-- Calculating standard errors, p-values, and confidence intervals.
+Python, JAX, Optax, NumPy, Matplotlib, mlcroissant.
 
-### 4. Multiple Linear Regression
-- Working with Kaggle's Student Performance dataset.
-- Loading data using `mlcroissant`.
-- Handling missing observations and encoding categorical predictors.
-- Training and tracking model performance.
+## Status
 
-### 5. Polynomial Regression
-- Constructing a polynomial design matrix:
-
-$$\Phi = [1, x, x^2]$$
-
-- Solving normal equations using `jnp.linalg.solve`.
-- Calculating residual standard error.
-- Using an F-test to evaluate the quadratic term:
-
-$$H_0: \beta_2 = 0$$
-
-## 🛠️ Tech Stack
-
-- **Python**
-- **JAX** — numerical computing and automatic differentiation.
-- **Optax** — gradient-based optimization.
-- **NumPy / JAX NumPy** — numerical operations.
-- **Matplotlib** — visualization.
-- **mlcroissant** — dataset loading.
-
-## 🎯 Motivation
-
-Statistical learning is more than fitting a model and minimizing a loss function.
-
-This project explores the relationship between optimization, statistical estimation, and inference — not only how models learn, but what their parameters represent, how uncertain their estimates are, and how statistical tests help evaluate them.
-
-The implementations follow the topics covered in *An Introduction to Statistical Learning (ISLR)*.
-
-**Status:** work in progress 🚧
+Work in progress. ISLR chapters fall as they fall.

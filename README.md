@@ -12,7 +12,7 @@ ISLR, implemented instead of imported. JAX + Optax, raw SGD included.
 | 3.1 | `OLS_simple_linear_regression_and_t_stat_calculation_in_JAX.ipynb` | Ordinary least squares, slope estimation, t-statistic |
 | 3.2 | `Statistical_Learning_3_2_Hypothesis_Testing_and_Confidence_Intervals_(Jax)_.ipynb` | RSS, standard errors, p-values, confidence intervals |
 | 3.3 | `Statistical_Learning_3_3_Multiple_Linear_Regression.ipynb` | Multiple regression, real-world dataset |
-| 3.6 | `ols_polynomial_regression_jax.ipynb` | Polynomial regression, normal equations, F-statistic |
+| — | `ols_polynomial_regression_jax.ipynb` | Polynomial regression, normal equations, F-statistic |
 
 ## What's inside
 
